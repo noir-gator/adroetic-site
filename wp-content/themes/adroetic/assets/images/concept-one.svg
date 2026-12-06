@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+  <title id="t">Conceptual illustration of Adroetic One guidance on a handheld device</title>
+  <rect width="800" height="600" fill="#F5EFE3"/>
+  <g fill="none" stroke="#DED5C9"><path d="M0 120H800M0 240H800M0 360H800M0 480H800M160 0V600M320 0V600M480 0V600M640 0V600"/></g>
+  <rect x="110" y="60" width="580" height="480" rx="28" fill="#141214"/>
+  <rect x="132" y="82" width="536" height="436" rx="12" fill="#21080F"/>
+  <g fill="none" stroke="#F5EFE3" stroke-opacity=".75" stroke-width="2" stroke-linecap="round">
+    <path d="M150 290H300M150 330H300M500 290H650M500 330H650"/>
+    <rect x="300" y="276" width="14" height="68" rx="2"/><rect x="486" y="276" width="14" height="68" rx="2"/>
+    <rect x="314" y="268" width="172" height="84" rx="16"/>
+    <circle cx="400" cy="310" r="26"/>
+    <rect x="393" y="226" width="14" height="42" rx="3"/>
+    <rect x="388" y="212" width="190" height="16" rx="8"/>
+  </g>
+  <g fill="none" stroke="#C5A47E" stroke-width="2"><path d="M290 196v-14h18M510 196v-14h-18M290 368v14h18M510 368v14h-18"/></g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4" fill="#C5A47E">
+    <text x="290" y="172">BALL VALVE · RECOGNIZED</text>
+    <text x="156" y="116" fill="#F5EFE3" fill-opacity=".7">STEP 03 / 06</text>
+  </g>
+  <rect x="156" y="126" width="120" height="2" fill="#F5EFE3" fill-opacity=".15"/><rect x="156" y="126" width="60" height="2" fill="#C5A47E"/>
+  <rect x="156" y="404" width="488" height="94" rx="6" fill="#FCFAF6"/>
+  <rect x="156" y="404" width="4" height="94" fill="#801D35"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#801D35"><text x="180" y="430">NEXT STEP</text></g>
+  <text x="180" y="458" font-family="Manrope, 'Inter Display', Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#141214">Rotate the handle a quarter turn to close.</text>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#746A6B"><text x="180" y="484">TECHNIQUE · OBSERVED   ·   GRIP · OK</text></g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#746A6B"><text x="110" y="574">CONCEPTUAL · NOT A PRODUCT SCREENSHOT</text></g>
+</svg>

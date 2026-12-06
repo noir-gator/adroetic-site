@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+  <title id="t">Conceptual illustration of the Adroetic Studio authoring canvas</title>
+  <rect width="800" height="600" fill="#F5EFE3"/>
+  <rect x="50" y="50" width="700" height="480" rx="10" fill="#FCFAF6" stroke="#DED5C9"/>
+  <path d="M50 96H750" stroke="#DED5C9"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#746A6B"><text x="72" y="78">PROCEDURE · VALVE CLOSURE · DRAFT</text></g>
+  <rect x="640" y="62" width="90" height="24" rx="2" fill="#500D1B"/>
+  <text x="685" y="78" text-anchor="middle" font-family="Manrope, 'Inter Display', Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#fff">Publish</text>
+  <path d="M220 96V530" stroke="#DED5C9"/>
+  <g font-family="Manrope, 'Inter Display', Inter, system-ui, sans-serif" font-size="13" fill="#141214">
+    <text x="72" y="134">01  Identify component</text>
+    <text x="72" y="170">02  Confirm state</text>
+    <rect x="58" y="188" width="154" height="30" rx="2" fill="#500D1B"/>
+    <text x="72" y="208" fill="#fff">03  Rotate handle</text>
+    <text x="72" y="244">04  Verify closed</text>
+    <text x="72" y="280">05  Record</text>
+    <text x="72" y="316" fill="#746A6B">+  Add step</text>
+  </g>
+  <g fill="#fff" stroke="#DED5C9">
+    <rect x="250" y="130" width="140" height="64" rx="4"/>
+    <rect x="250" y="236" width="140" height="64" rx="4"/>
+    <rect x="250" y="342" width="140" height="64" rx="4" stroke="#801D35" stroke-width="2"/>
+    <rect x="250" y="448" width="140" height="64" rx="4"/>
+  </g>
+  <g stroke="#C5A47E" stroke-width="1.5" fill="none"><path d="M320 194v42M320 300v42M320 406v42"/></g>
+  <g font-family="Manrope, 'Inter Display', Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#141214">
+    <text x="266" y="168">Identify component</text><text x="266" y="274">Confirm state</text><text x="266" y="380">Rotate handle</text><text x="266" y="486">Verify closed</text>
+  </g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#746A6B">
+    <text x="266" y="150">VISION</text><text x="266" y="256">VISION</text><text x="266" y="362" fill="#801D35">MOVEMENT</text><text x="266" y="468">VISION</text>
+  </g>
+  <rect x="430" y="130" width="296" height="276" rx="4" fill="#fff" stroke="#DED5C9"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#801D35"><text x="450" y="160">TECHNIQUE ASSESSMENT</text></g>
+  <g font-family="Manrope, 'Inter Display', Inter, system-ui, sans-serif" font-size="13" fill="#141214">
+    <text x="450" y="200">Grip on handle</text><text x="450" y="244">Rotation direction</text><text x="450" y="288">Quarter turn completed</text>
+    <text x="450" y="332">Supplemental training</text>
+  </g>
+  <g fill="#F5EFE3" stroke="#DED5C9"><rect x="650" y="186" width="56" height="20" rx="10"/><rect x="650" y="230" width="56" height="20" rx="10"/><rect x="650" y="274" width="56" height="20" rx="10"/></g>
+  <g fill="#500D1B"><circle cx="694" cy="196" r="7"/><circle cx="694" cy="240" r="7"/><circle cx="694" cy="284" r="7"/></g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#746A6B"><text x="450" y="356">IF NOT OBSERVED → ASSIGN MODULE 2</text></g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#746A6B"><text x="50" y="568">CONCEPTUAL · NOT A PRODUCT SCREENSHOT</text></g>
+</svg>
